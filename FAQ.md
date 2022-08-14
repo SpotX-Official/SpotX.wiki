@@ -83,7 +83,7 @@ But if you use the second case, then when you try to use the Spicetify commands,
 
 
 
-I have a premium account, but I still want to use SpotX, is this possible?
+## I have a premium account, but I still want to use SpotX, is this possible?
 
 Yes, there is such an opportunity, you need to run a [special installation](https://raw.githack.com/amd64fox/SpotX/main/scripts/Install_Prem.bat) without ad blocking.
 
