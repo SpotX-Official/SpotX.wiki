@@ -1,5 +1,4 @@
-<div align="center"><h2>I have an error / bug / strange client behavior, what can I do ?</h2></div>
-
+## I have an error / bug / strange client behavior, what can I do ?
 
 If you notice an error or other malfunction in the mod or in its installation, then do not rush to create a problem report, try this couple of simple steps, this helps to solve a large number of different bugs:
 
@@ -11,7 +10,7 @@ If you notice an error or other malfunction in the mod or in its installation, t
   In the meantime, you are waiting for a fix, you can temporarily return to the previous version of Spotify that worked for you and block updates in it, [this instruction](https://github.com/amd64fox/Rollback-Spotify) will help you with this.
 
 
-<div align="center"><h2>It seems I have an old version of PowerShell 2.0, can I install a patch with it?</h2></div>
+## It seems I have an old version of PowerShell 2.0, can I install a patch with it?
 
 No, you will get something like this error
  <details>
@@ -33,21 +32,21 @@ Do the following:
 
 
 
-<div align="center"><h2>How to downgrade Spotify version?</h2></div>
+## How to downgrade Spotify version?
 
 If you have problems with the patch after upgrading the client version, then use this [tool](https://github.com/amd64fox/Rollback-Spotify) to revert back to the working version.
 
 
 
 
-<div align="center"><h2>SpotX is forcibly installing/updating an outdated version of Spotify, but a new version has already been released, how do I install it?</h2></div>
+## SpotX is forcibly installing/updating an outdated version of Spotify, but a new version has already been released, how do I install it?
 
 SpotX installs/updates the recommended version which is the most stable according to the author of the patch.
 If a new version has been released, and SpotX has not yet been updated, then you have two options:
 - Stay on the recommended version and block automatic Spotify updates
 - Install the latest version of Spotify and run [`Usual installation`](https://github.com/amd64fox/SpotX#choose-installation-type), confirm during the installation that you want to continue with the installation with the version that has not been tested yet, but do not forget that mistakes are possible with it.
 
-<div align="center"><h2>I got an error editing my hosts file, how can I fix it?</h2></div>
+## I got an error editing my hosts file, how can I fix it?
 This error can be fixed in two ways:
 
 - Just run the bat file as administrator
@@ -58,21 +57,20 @@ or
 
 
 
-
-<div align="center"><h2>My hosts file got corrupted during installation, how do I get it back?</h2></div>
+## My hosts file got corrupted during installation, how do I get it back?
 
 If you need your old hosts file, then you can find a backup of it in the same folder named `hosts.bak`
 
-<div align="center"><h2>I want to translate the installer into my language, how can I do that?</h2></div>
+## I want to translate the installer into my language, how can I do that?
 
 If you would like to translate the installer into your language, you can do so [here](https://github.com/amd64fox/SpotX/issues/new?assignees=&labels=%F0%9F%8C%90+New+translation&template=installer-new-translation.yml), and if you notice a bug in current languages, you can report it [here](https://github.com/amd64fox/SpotX/issues/new?assignees=&labels=%F0%9F%8C%90+Fix+translation&template=itranslation-fix.yml).
 
 
 
 
-<div align="center"><h2>Can I use SpotX and Spicetify together?</h2></div>
+## Can I use SpotX and Spicetify together?
 
-Yes you can do this, for example:
+Yes, you can do this, for example:
 
 1. First install SpotX, then install Spicetify on top and customize it to your taste.
 
@@ -85,6 +83,10 @@ But if you use the second case, then when you try to use the Spicetify commands,
 
 
 
-<div align="center"><h2>I have a premium account but I still want to use SpotX, is this possible?</h2></div>
+I have a premium account, but I still want to use SpotX, is this possible?
 
 Yes, there is such an opportunity, you need to run a [special installation](https://raw.githack.com/amd64fox/SpotX/main/scripts/Install_Prem.bat) without ad blocking.
+
+
+## My region is South Korea and the mod doesn't work for me, why?
+South Korea is the only region that does not contain free Spotfy so the mod will not work in that region.
